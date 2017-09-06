@@ -1,1 +1,1 @@
-Welcome to the VJ-Base wiki!
+Welcome to the VJ Base wiki!
