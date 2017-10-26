@@ -1,3 +1,4 @@
+**You must respect the following rules before using VJ Base!**
 1. You must require VJ Base, more information is located below this list.
 2. You may not take any parts of VJ Base and redistribute into another addon.
 3. Credit me (DrVrej) in the addon's description.
