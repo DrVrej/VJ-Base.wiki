@@ -1,4 +1,5 @@
 _Note: All functions and variables are located inside the base files!_
+
 | Base Type  | Description |
 | ------------- | ------------- |
 |npc_vj_creature_base| Most used base for making SNPCs, provides the most customization.|
