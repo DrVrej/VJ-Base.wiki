@@ -1,5 +1,6 @@
 # Important Links
 * [Rules](https://github.com/DrVrej/VJ-Base/wiki/Rules)
+* [Tutorial Video](https://www.youtube.com/watch?v=dGoqEpFZ5_M)
 * [GitHub Repository](https://github.com/DrVrej/VJ-Base)
 * [Workshop Page](http://steamcommunity.com/sharedfiles/filedetails/?id=131759821)
 * [Official and Unofficial Addons](http://steamcommunity.com/sharedfiles/filedetails/?id=1080924955)
