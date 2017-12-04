@@ -7,4 +7,4 @@
 # How to Require VJ Base:
 * Put VJ Base as a required item.
 * Put in the description that it uses VJ Base, including a link to VJ Base.
-* **EXTRA:** You can put `[VJ]` or `[VJ Base]` in the title of your addon to let people know it uses VJ Base.
+* **OPTIONAL:** You can put `[VJ]` or `[VJ Base]` in the title of your addon to let people know it uses VJ Base.
