@@ -13,4 +13,4 @@
 * All base types, [Click to View](https://github.com/DrVrej/VJ-Base/wiki/Base-Types).
 * First time uploading to the Steam Workshop? Follow these steps, [Click to View](https://wiki.garrysmod.com/page/Workshop_Addon_Creation).
 
-_Please make sure the addon is a good working condition before uploading it publicly!_
+_Please make sure the addon is in a good working condition before uploading it publicly!_
