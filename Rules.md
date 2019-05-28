@@ -3,6 +3,7 @@
 2. You may not take any parts of VJ Base and redistribute into another addon.
 3. Credit me (DrVrej) in the addon's description.
 4. Be sure to give credits to other people as well, example: "Tripwire - For letting me use their models."
+5. Lastly, please make sure the addon is in a good working condition before uploading it publicly!
 
 # How to Require VJ Base:
 * Put VJ Base as a required item.
