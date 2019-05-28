@@ -12,4 +12,5 @@
 * Use the Dummy file as a skeleton for the addon, [Download Link](http://www.mediafire.com/file/d3yb8va23r90f9y/VJ+Base+Dummy+%28February+8%2C+2019%29.zip). `Updated: February 8, 2019`
 * All base types, [Click to View](https://github.com/DrVrej/VJ-Base/wiki/Base-Types).
 * First time uploading to the Steam Workshop? Follow these steps, [Click to View](https://wiki.garrysmod.com/page/Workshop_Addon_Creation).
+
 _Please make sure the addon is a good working condition before uploading it publicly!_
