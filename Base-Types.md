@@ -9,4 +9,5 @@
 |obj_vj_spawner_base | Used to make spawners, supports one-time or interval spawning.|
 |obj_vj_projectile_base | Used to make projectiles, especially for range-based SNPCs or weapons.|
 |obj_vj_gib | Used to make gib entities, mostly for SNPCs with dismemberment.|
+|prop_vj_animatable | Used to make entities with animations.|
 |weapon_vj_base | Used to make weapons, especially for NPCs.|
