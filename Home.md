@@ -9,7 +9,7 @@
 * Making an addon with VJ Base will require good knowledge of how Lua works. There are many tutorials online on how to script using Lua. There is also a tutorial on how Garry's Mod Lua works, [Click to View](http://wiki.garrysmod.com/page/Beginner_Tutorial_Intro). 
 * Be sure to always follow all the [Rules](https://github.com/DrVrej/VJ-Base/wiki/Rules) to avoid any unnecessary problems.
 * Tutorial Video, [Click to View](https://www.youtube.com/watch?v=dGoqEpFZ5_M).
-* Use the Dummy file as a skeleton for the addon, [Download Link](http://www.mediafire.com/file/d3yb8va23r90f9y/VJ+Base+Dummy+%28February+8%2C+2019%29.zip). `Updated: February 8, 2019`
+* Use the Dummy file as a skeleton for the addon, [Download Link](https://github.com/DrVrej/VJ-Base/tree/dummy_file).
 * All base types, [Click to View](https://github.com/DrVrej/VJ-Base/wiki/Base-Types).
 * First time uploading to the Steam Workshop? Follow these steps, [Click to View](https://wiki.garrysmod.com/page/Workshop_Addon_Creation).
 
