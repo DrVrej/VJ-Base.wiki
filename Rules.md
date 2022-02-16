@@ -5,7 +5,7 @@
 4. Be sure to give credits to other people as well, example: "Tripwire - For letting me use their models."
 5. Lastly, please make sure the addon is in a good working condition before uploading it publicly!
 
-## How to Require VJ Base:
+# How to Require VJ Base:
 * Put VJ Base as a required item.
 * Put in the description that it uses VJ Base, including a link to VJ Base.
 * **OPTIONAL:** You can put `[VJ]` or `[VJ Base]` in the title of your addon to let people know it uses VJ Base.
