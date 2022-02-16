@@ -23,10 +23,10 @@ _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
 | SOUND_READINESS_MEDIUM ❌ | 32768 | UNUSED, purpose was for player companion |
 | SOUND_READINESS_HIGH ❌ | 65536 | UNUSED, purpose was for player companion |
 | SOUND_CONTEXT_FROM_SNIPER | 1048576 | Combine Sniper aim position |
-| SOUND_CONTEXT_GUNFIRE | 2097152 | Added to SOUND_COMBAT |
+| SOUND_CONTEXT_GUNFIRE | 2097152 | Added to SOUND_COMBAT, only used by AR2/SMG1/Pistol |
 | SOUND_CONTEXT_MORTAR | 4194304 | Mortars from `func_tank` |
 | SOUND_CONTEXT_COMBINE_ONLY | 8388608 | Combine Dropship deployment location, hacked friendly Rollermines, Combine throwing grenades |
-| SOUND_CONTEXT_REACT_TO_SOURCE | 16777216 | Made for reacting to the source's origin, not the sound's location: Combine Sniper aim position, Strider firing its minigun, enemy/friendly Rollermines moving, Gunship's belly cannon impact position, Dropship's turret impact position, Hunter's Flechette impact position |
+| SOUND_CONTEXT_REACT_TO_SOURCE | 16777216 | _Made for reacting to the source's origin, not the sound's location_: Combine Sniper laser position, Strider minigun impact position, enemy/friendly Rollermines moving, Gunship's belly cannon impact position, Dropship's turret impact position, Hunter's Flechette impact position |
 | SOUND_CONTEXT_EXPLOSION | 33554432 | RadiusBlast, Combine ball exploding |
 | SOUND_CONTEXT_EXCLUDE_COMBINE | 67108864 | Things that Combine should ignore: Strider Legs, Attacking Rollermine, Hunter Flechette |
 | SOUND_CONTEXT_DANGER_APPROACH | 134217728 | enemy/friendly Rollermines |
