@@ -1,4 +1,7 @@
 # Sound Hints
-GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND
+_GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
 
-# Test
+| Enum Name | Number | Notes |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
