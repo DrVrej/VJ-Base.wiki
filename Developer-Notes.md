@@ -1,6 +1,5 @@
 # Sound Hints
 _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
-
 | Enum Name | Number | Notes |
 | :--- | :--- | :--- |
 | SOUND_NONE | 0 | No Sounds |
@@ -9,9 +8,9 @@ _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
 | SOUND_PLAYER | 4 | Footsteps |
 | SOUND_DANGER | 8 | Critical explosive barrel, the beep of a grenade |
 | SOUND_BULLET_IMPACT | 16 | Bullet holes |
-| SOUND_CARCASS | 32 | N/A (Considered a scent) |
-| SOUND_MEAT | 64 | N/A (Considered a scent) |
-| SOUND_GARBAGE | 128 | N/A (Considered a scent) |
+| SOUND_CARCASS ❌ | 32 | UNUSED |
+| SOUND_MEAT ❌ | 64 | UNUSED |
+| SOUND_GARBAGE ❌ | 128 | UNUSED |
 | SOUND_THUMPER | 256 | HL2 Combine Thumper |
 | SOUND_BUGBAIT | 512 | Impact Location (Not squeeze!) |
 | SOUND_PHYSICS_DANGER | 1024 | N/A |
@@ -32,4 +31,8 @@ _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
 | SOUND_CONTEXT_ALLIES_ONLY | 268435456 | Only player allies can hear this sound. |
 | SOUND_CONTEXT_PLAYER_VEHICLE | 536870912 | HACK: need this because we're not treating the SOUND_xxx values as true bit values! See switch in OnListened. |
 
+```
+bit.bor(SOUND_DANGER, SOUND_CONTEXT_PLAYER_VEHICLE) --> Detects when a player is driving a Jeep or Jalopy (Not Airboats!)
+
+```
 
