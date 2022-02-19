@@ -8,7 +8,7 @@ _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
 | SOUND_COMBAT | 1 | Grenade explosions |
 | SOUND_WORLD | 2 | N/A |
 | SOUND_PLAYER | 4 | Footsteps |
-| SOUND_DANGER | 8 | Critical explosive barrel, the beep of a grenade |
+| SOUND_DANGER | 8 | Props on fire, barrels about to explode, combine rappelling??, Combine Mine triggered, SMG1 grenades, HL2 grenade, Antlion Worker spit, Antlion Guard Charge, Combine Helicopter turret impact location & bomb drop warning, Combine Dropship deploy & turret impact locations, Combine Gunship belly cannon & turret impact locations, Manhacks opening their blades, Rollermine about to self-destruct, Stalker laser impact location, Zombine Grenade, Combine APC moving, in the path of an Airboat |
 | SOUND_BULLET_IMPACT | 16 | Bullet holes |
 | SOUND_CARCASS ❌ | 32 | UNUSED in Source |
 | SOUND_MEAT ❌ | 64 | UNUSED in Source |
@@ -16,7 +16,7 @@ _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
 | SOUND_THUMPER | 256 | HL2 Combine Thumper |
 | SOUND_BUGBAIT | 512 | Impact Location (Not squeeze!) |
 | SOUND_PHYSICS_DANGER | 1024 | N/A |
-| SOUND_DANGER_SNIPER | 2048 | N/A (Supposed to scare Combine Snipers) |
+| SOUND_DANGER_SNIPERONLY | 2048 | N/A (Supposed to scare Combine Snipers) |
 | SOUND_MOVE_AWAY | 4096 | N/A |
 | SOUND_PLAYER_VEHICLE | 8192 | Airboats |
 | SOUND_READINESS_LOW ❌ | 16384 | UNUSED, purpose was for player companion |
@@ -34,6 +34,9 @@ _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
 | SOUND_CONTEXT_PLAYER_VEHICLE | 536870912 | Jeep or Jalopy |
 
 ```
+bit.bor(SOUND_DANGER, SOUND_CONTEXT_EXCLUDE_COMBINE) ---> Flechette impact position, Strider foot impact position,
+bit.bor(SOUND_DANGER, SOUND_CONTEXT_REACT_TO_SOURCE) ---> Combine dropship impact position, Combine gunship turret impact position, Strider minigun impact position,
 bit.bor(SOUND_DANGER, SOUND_CONTEXT_PLAYER_VEHICLE) --> Detects when a player is driving a Jeep or Jalopy (Not Airboats!)
+bit.bor(SOUND_DANGER, SOUND_CONTEXT_MORTAR) ---> Combine mortars impact position
 ```
 
