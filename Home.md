@@ -3,7 +3,7 @@
 * [Tutorial Video](https://www.youtube.com/watch?v=dGoqEpFZ5_M)
 * [GitHub Repository](https://github.com/DrVrej/VJ-Base)
 * [Workshop Page](http://steamcommunity.com/sharedfiles/filedetails/?id=131759821)
-* [Official and Unofficial Addons](http://steamcommunity.com/sharedfiles/filedetails/?id=1080924955)
+* [Official and Unofficial Addons (Archived)](http://steamcommunity.com/sharedfiles/filedetails/?id=1080924955)
 
 # Making an Addon
 * Making an addon with VJ Base will require good knowledge of how Lua works. There are many tutorials online on how to script using Lua. There is also a tutorial on how Garry's Mod Lua works, [Click to View](http://wiki.garrysmod.com/page/Beginner_Tutorial_Intro). 
