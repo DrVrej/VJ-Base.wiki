@@ -2,6 +2,7 @@ This page contains bunch of useful information for various different topics. Sug
 
 # Sound Hints
 _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
+
 ❌: Unused by Source Engine (Can still be used though)
 | Enum Name | Number | Default Triggers |
 | :--- | :--- | :--- |
@@ -34,10 +35,11 @@ _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
 | SOUND_CONTEXT_ALLIES_ONLY | 268435456 | Only used for barnacles + does NOT work |
 | SOUND_CONTEXT_PLAYER_VEHICLE | 536870912 | Jeep or Jalopy |
 
-```
-bit.bor(SOUND_DANGER, SOUND_CONTEXT_EXCLUDE_COMBINE) ---> Flechette impact position, Strider foot impact position,
-bit.bor(SOUND_DANGER, SOUND_CONTEXT_REACT_TO_SOURCE) ---> Combine dropship impact position, Combine gunship turret impact position, Strider minigun impact position,
-bit.bor(SOUND_DANGER, SOUND_CONTEXT_PLAYER_VEHICLE) --> Detects when a player is driving a Jeep or Jalopy (Not Airboats!)
-bit.bor(SOUND_DANGER, SOUND_CONTEXT_MORTAR) ---> Combine mortars impact position
-```
-
+**Combinations:**
+Example: `bit.bor(SOUND_DANGER, SOUND_CONTEXT_EXCLUDE_COMBINE)`
+| Enum combination | Default Triggers |
+| :--- | :--- |
+| SOUND_DANGER, SOUND_CONTEXT_EXCLUDE_COMBINE| Flechette impact position, Strider foot impact position |
+| SOUND_DANGER, SOUND_CONTEXT_REACT_TO_SOURCE | Combine dropship impact position, Combine gunship turret impact position, Strider minigun impact position |
+| SOUND_DANGER, SOUND_CONTEXT_PLAYER_VEHICLE | Detects when a player is driving a Jeep or Jalopy (Not Airboats!) |
+| SOUND_DANGER, SOUND_CONTEXT_MORTAR | Combine mortars impact position |
