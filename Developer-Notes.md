@@ -2,6 +2,7 @@ This page contains bunch of useful information for various different topics. Sug
 
 # Sound Hints
 _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
+❌: Unused by Source Engine (Can still be used though)
 | Enum Name | Number | Default Triggers |
 | :--- | :--- | :--- |
 | SOUND_NONE | 0 | No Sounds |
