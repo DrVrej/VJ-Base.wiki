@@ -1,10 +1,14 @@
 This page will give a brief description on what type of animations a developer can use in VJ Base.
+# Animation Types
+Base animation functions such as `VJ_ACT_PLAYACTIVITY` use the system described below:
+| Type | Examples | Prefix |
+| :--- | :----: | :----: |
+| Activity | [ACT_*](https://wiki.facepunch.com/gmod/Enums/ACT) enums, `idle2`, `dance` | N/A |
+| Sequence | `vj_seq_idle`, `vj_seq_im_a_sequence` | `vj_seq` |
+| Gesture | `vj_ges_shoot`, `vj_ges_im_a_gesture` | `vj_ges` |
 
-![](https://i.imgur.com/SmgpSNB.png)
 
-Also, movement animations **MUST** have walk frames!
-
-# Reserved Animations
+# Reserved Activities
 _Following are reserved for specific animations things and should only be used for their reserved actions._
 
 **✅ = Translatable and editable! ⛔ = Engine's animation control activities, should not translate or edit!**
