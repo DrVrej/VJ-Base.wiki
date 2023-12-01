@@ -1,4 +1,7 @@
-This page will give a brief description on what type of animations a developer can use in VJ Base.
+**Brief description on how animations work and which activities a developer can use in VJ Base.**
+
+**NOTE:** Walk frames are required for there to be any movement. (Unless you make your own system.)
+
 # Animation Types
 Base animation functions such as `VJ_ACT_PLAYACTIVITY` use the system described below:
 | Type | Examples | Prefix |
@@ -14,7 +17,7 @@ _Following are reserved for specific animations things and should only be used f
 **✅ = Translatable and editable! ⛔ = Engine's animation control activities, should not translate or edit!**
 | Activity | Description | Allowance | Source | Base |
 | :--- | :---- | :---: | :---: | :---: |
-| ACT_IDLE | Idle stand | ✅ | Engine & Lua | N/A |
+| ACT_IDLE | Idle stand, sequences in the QC should be flagged with `loop` | ✅ | Engine & Lua | N/A |
 | ACT_WALK | Walking movement | ✅ | Engine | N/A |
 | ACT_RUN | Running movement | ✅ | Engine | N/A |
 | ACT_JUMP | Movement jump start | ✅ | Engine | N/A |
