@@ -22,6 +22,7 @@ _Following are reserved for specific animations things and should only be used f
 | ACT_COWER | Idle stand replacement when scared & hiding | ✅ | Lua | Human |
 | ACT_WALK | Walking movement | ✅ | Engine | N/A |
 | ACT_RUN | Running movement | ✅ | Engine | N/A |
+| ACT_RUN_PROTECTED | Running movement replacement when scared & hiding | ✅ | Lua | Human |
 | ACT_JUMP | Movement jump start | ✅ | Engine | N/A |
 | ACT_GLIDE | Movement jump in air | ✅ | Engine | N/A |
 | ACT_LAND | Movement jump land (finish) | ✅ | Engine | N/A |
