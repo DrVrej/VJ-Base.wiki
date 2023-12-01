@@ -18,6 +18,8 @@ _Following are reserved for specific animations things and should only be used f
 | Activity | Description | Edit | Source | Base |
 | :--- | :---- | :---: | :---: | :---: |
 | ACT_IDLE | Idle stand, sequences in the QC should be flagged with `loop` | ✅ | Engine & Lua | N/A |
+| ACT_IDLE_ANGRY | Idle stand replacement when aiming gun | ✅ | Lua | Human |
+| ACT_COWER | Idle stand replacement when scared & hiding | ✅ | Lua | Human |
 | ACT_WALK | Walking movement | ✅ | Engine | N/A |
 | ACT_RUN | Running movement | ✅ | Engine | N/A |
 | ACT_JUMP | Movement jump start | ✅ | Engine | N/A |
