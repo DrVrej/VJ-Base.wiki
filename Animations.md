@@ -7,14 +7,24 @@ Also, movement animations **MUST** have walk frames!
 # Reserved Animations
 _Following are reserved for specific animations things and should only be used for their reserved actions._
 
-| Activity | Description | Translatable |
-| :---:        |    :----:   |          :---: |
-| ACT_IDLE | Idle stand | ✅ |
-| ACT_WALK | Walking movement | ✅ |
-| ACT_RUN | Running movement | ✅ |
-| ACT_RUN | Running movement | ✅ |
-| ACT_RUN | Running movement | ✅ |
-| ACT_RUN | Running movement | ✅ |
-| ACT_RUN | Running movement | ✅ |
-| ACT_RUN | Running movement | ✅ |
-| ACT_RUN | Running movement | ✅ |
+**✅ = Translatable and editable! ⛔ = Engine's animation control activities, should not translate or edit!**
+| Activity | Description | Allowance | Source | Base |
+| :--- | :---- | :---: | :---: | :---: |
+| ACT_IDLE | Idle stand | ✅ | Engine & Lua | N/A |
+| ACT_WALK | Walking movement | ✅ | Engine | N/A |
+| ACT_RUN | Running movement | ✅ | Engine | N/A |
+| ACT_JUMP | Movement jump start | ✅ | Engine | N/A |
+| ACT_GLIDE | Movement jump in air | ✅ | Engine | N/A |
+| ACT_LAND | Movement jump land (finish) | ✅ | Engine | N/A |
+| ACT_CLIMB_UP | Movement climb up | ✅ | Engine | N/A |
+| ACT_CLIMB_DOWN | Movement climb down | ✅ | Engine | N/A |
+| ACT_CLIMB_DISMOUNT | Movement climb finish | ✅ | Engine | N/A |
+| ACT_TURN_RIGHT | Turn right if `ang <= -45` | ✅ | Engine | N/A |
+| ACT_90_RIGHT | Turn right if `ang <= -80` and `ang >= -100` | ✅ | Engine | N/A |
+| ACT_TURN_LEFT | Turn left if `ang >= 45` | ✅ | Engine | N/A |
+| ACT_90_LEFT | Turn left if `ang >= 80` and `ang <= 100` | ✅ | Engine | N/A |
+| ACT_180_LEFT | Turn left if `ang >= 160` | ✅ | Engine | N/A |
+| ACT_INVALID ( -1 ) | Used to check for invalid / non-existent animations | ⛔ | Engine & Lua | N/A |
+| ACT_RESET ( 0 ) | Used to force `m_Activity` to `m_IdealActivity` | ⛔ | Engine | N/A |
+| ACT_DO_NOT_DISTURB | Keeps `MaintainActivity` from overriding sequences | ⛔ | Engine & Lua | N/A |
+| ACT_TRANSITION | For transitions between animations | ⛔ | Engine | N/A |
