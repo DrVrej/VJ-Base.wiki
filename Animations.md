@@ -21,7 +21,9 @@ _Following are reserved for specific animations things and should only be used f
 | ACT_IDLE_ANGRY | Idle stand replacement when aiming gun | ✅ | Lua | Human |
 | ACT_COWER | Idle stand replacement when scared & hiding | ✅ | Lua | Human |
 | ACT_WALK | Walking movement | ✅ | Engine | N/A |
+| ACT_WALK_AIM | Walking movement while aiming its gun | ✅ | Engine & Lua | Human |
 | ACT_RUN | Running movement | ✅ | Engine | N/A |
+| ACT_RUN_AIM | Running movement while aiming its gun | ✅ | Engine & Lua | Human |
 | ACT_RUN_PROTECTED | Running movement replacement when scared & hiding | ✅ | Lua | Human |
 | ACT_JUMP | Movement jump start | ✅ | Engine | N/A |
 | ACT_GLIDE | Movement jump in air | ✅ | Engine | N/A |
