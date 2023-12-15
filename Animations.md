@@ -14,7 +14,7 @@ Base animation functions such as `VJ_ACT_PLAYACTIVITY` use the system described 
 # Reserved Activities
 _Following are reserved for specific animations things and should only be used for their reserved actions._
 
-**✅ = Translatable and editable! ⛔ = Engine's animation control activities, should not translate or edit!**
+**✅ = Translatable and editable! ⛔ = Engine's animation control activities, should not translate / edit!**
 | Activity | Description | Edit | Source | Base |
 | :--- | :---- | :---: | :---: | :---: |
 | ACT_IDLE | Idle stand, sequences in the QC should be flagged with `loop` | ✅ | Engine & Lua | N/A |
