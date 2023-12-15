@@ -26,7 +26,7 @@ _Following are reserved for specific animations things and should only be used f
 | ACT_RUN_AIM | Running movement replacement while aiming a gun | ✅ | Engine & Lua | Human |
 | ACT_RUN_PROTECTED | Running movement replacement when scared & hiding | ✅ | Lua | Human |
 | ACT_JUMP | Movement jump start | ✅ | Engine | N/A |
-| ACT_GLIDE | Movement jump in air | ✅ | Engine | N/A |
+| ACT_GLIDE | Movement jump in air, played after `ACT_JUMP` has finished! | ✅ | Engine | N/A |
 | ACT_LAND | Movement jump land (finish) | ✅ | Engine | N/A |
 | ACT_CLIMB_UP | Movement climb up | ✅ | Engine | N/A |
 | ACT_CLIMB_DOWN | Movement climb down | ✅ | Engine | N/A |
