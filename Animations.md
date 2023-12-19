@@ -7,8 +7,8 @@ Base animation functions such as `VJ_ACT_PLAYACTIVITY` use the system described 
 | Type | Examples | Prefix |
 | :--- | :----: | :----: |
 | Activity | [ACT_*](https://wiki.facepunch.com/gmod/Enums/ACT) enums, `idle2`, `dance` | N/A |
-| Sequence | `vj_seq_idle`, `vj_seq_im_a_sequence` | `vj_seq` |
-| Gesture | `vj_ges_shoot`, `vj_ges_im_a_gesture` | `vj_ges` |
+| Sequence | `vjseq_idle`, `vjseq_im_a_sequence` | `vjseq_` |
+| Gesture | `vjges_shoot`, `vjges_im_a_gesture` | `vjges_` |
 
 
 # Reserved Activities
