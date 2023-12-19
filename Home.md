@@ -1,4 +1,3 @@
-# Important Links
 * [Rules](https://github.com/DrVrej/VJ-Base/wiki/Rules)
 * [Tutorial Video](https://www.youtube.com/watch?v=dGoqEpFZ5_M)
 * [GitHub Repository](https://github.com/DrVrej/VJ-Base)
