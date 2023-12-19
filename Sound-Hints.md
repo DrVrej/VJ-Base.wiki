@@ -1,6 +1,3 @@
-This page contains bunch of useful information for various different topics. Suggestions are welcomed!
-
-# Sound Hints
 _GMod Wiki: https://wiki.facepunch.com/gmod/Enums/SOUND_
 
 ❌: Unused by Source Engine (Can still be used though)
