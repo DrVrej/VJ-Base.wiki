@@ -1,13 +1,1 @@
-**_Note: All functions and variables are located inside the base files!_**
-
-| Base Type  | Description |
-| ------------- | ------------- |
-|npc_vj_creature_base| Most used base for making NPCs, provides the most customization.|
-|npc_vj_human_base| Mostly used for human-like NPCs, very good for NPCs that use weapons.|
-|npc_vj_tank_base | Used as the chassis for tank-based NPCs.|
-|npc_vj_tankg_base | Used as the gunner or turret for tank NPCs.|
-|obj_vj_spawner_base | Used to make spawners, supports one-time or interval spawning.|
-|obj_vj_projectile_base | Used to make projectiles, especially for range-based NPCs or weapons.|
-|obj_vj_gib | Used to make gib entities, mostly for NPCs with dismemberment.|
-|prop_vj_animatable | Used to make entities with animations.|
-|weapon_vj_base | Used to make weapons, especially for NPCs.|
+# Page moved to [Here](https://drvrej.com/project/vjbase/bases/)
