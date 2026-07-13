@@ -1,1 +1,0 @@
-# Page moved to [Here](https://drvrej.com/project/vjbase/bases/)
